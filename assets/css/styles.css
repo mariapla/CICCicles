@@ -63,7 +63,7 @@ em { font-family: var(--font-serif); font-style: italic; font-weight: 400; lette
 .btn:hover .arrow { transform: translateX(4px); }
 .btn-lg { min-height: 56px; padding: 0 var(--s-6); font-size: 17px; }
 .btn-primary { background: var(--blue); color: #fff; }
-.btn-primary:hover { background: var(--blue-strong); }
+.btn-primary:hover { background: var(--magenta); color: var(--ink); }
 .btn-secondary { border-color: var(--ink); color: var(--ink); background: transparent; }
 .btn-secondary:hover { background: var(--ink); color: var(--paper); }
 .btn-magenta { background: var(--magenta); color: var(--ink); }
@@ -93,6 +93,7 @@ em { font-family: var(--font-serif); font-style: italic; font-weight: 400; lette
 }
 .nav-list a:not(.btn):hover { background-size: 100% 1.5px; }
 .nav-mobile-only { display: none; }
+@media (min-width: 900px) and (max-width: 1099px) { .nav-list { gap: var(--s-4); } .header-inner { gap: var(--s-4); } }
 .menu-toggle { display: none; }
 
 @media (max-width: 899px) {
@@ -250,6 +251,41 @@ details[open] .idx-plus { transform: rotate(45deg); background: var(--magenta); 
 .v-num { font-size: var(--fs-small); font-weight: 600; color: var(--blue); padding-top: .55em; grid-row: span 2; }
 .valors-list h3 { font-size: var(--fs-h3); font-weight: 700; letter-spacing: -0.02em; line-height: 1.15; }
 .valors-list p { color: var(--muted); max-width: 56ch; }
+
+/* ---------- Erasmus ---------- */
+.erasmus { background: var(--ink); color: var(--paper); }
+.erasmus em { color: var(--magenta); }
+.erasmus-intro { display: grid; gap: var(--s-4); max-width: 46ch; }
+.erasmus-intro p:not(.lead) { color: rgba(243,241,236,.75); }
+.stories { display: grid; gap: var(--s-8) var(--s-7); grid-template-columns: 1fr; }
+@media (min-width: 800px) {
+  .stories { grid-template-columns: 1fr 1fr; }
+  .story:nth-child(2) { margin-top: var(--s-9); }
+}
+.story img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+.story figcaption { padding-top: var(--s-5); display: grid; gap: var(--s-4); }
+.story-meta { display: grid; gap: var(--s-1); }
+.story-meta strong { font-size: var(--fs-h3); font-weight: 700; letter-spacing: -0.02em; line-height: 1.1; }
+.story-meta span { font-size: var(--fs-small); text-transform: uppercase; letter-spacing: .08em; font-weight: 600; color: var(--magenta); }
+.story blockquote p { font-size: var(--fs-lead); line-height: 1.45; color: rgba(243,241,236,.85); max-width: 52ch; }
+.erasmus-foot {
+  display: grid; gap: var(--s-6); grid-template-columns: 1fr; align-items: start;
+  margin-top: var(--s-9); padding-top: var(--s-6); border-top: 1px solid rgba(243,241,236,.35);
+}
+@media (min-width: 900px) { .erasmus-foot { grid-template-columns: 5fr 7fr; gap: var(--s-9); } }
+.erasmus-note { color: rgba(243,241,236,.75); font-size: 16px; }
+.doc-links { border-top: 1px solid rgba(243,241,236,.35); }
+.doc-links li { border-bottom: 1px solid rgba(243,241,236,.35); }
+.doc-links a {
+  display: flex; justify-content: space-between; gap: var(--s-4); align-items: center;
+  min-height: 52px; padding-block: var(--s-3); text-decoration: none; font-weight: 600;
+  transition: color .2s var(--ease), padding .25s var(--ease);
+}
+.doc-links a span { font-size: var(--fs-small); letter-spacing: .08em; color: rgba(243,241,236,.6); }
+.doc-links a:hover { color: var(--magenta); padding-left: var(--s-2); }
+.erasmus :focus-visible { outline-color: var(--magenta); }
+.convenis-list p a { color: var(--paper); text-underline-offset: .2em; }
+.convenis-list p a:hover { color: var(--magenta); }
 
 /* ---------- Treballs ---------- */
 .treballs { background: var(--paper-2); border-block: var(--line); }

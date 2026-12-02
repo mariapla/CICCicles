@@ -54,7 +54,7 @@ Titulares con tracking negativo (-0.03em a -0.045em). Ancho de lectura máximo d
 
 ## Componentes
 
-- **Botón primario**: píldora `--blue` con texto blanco, 48px de alto mínimo y una flecha `→`. Hover: `--blue-strong` y la flecha se desplaza 4px. Foco: anillo de 3px `--blue` con 3px de separación. En las secciones oscuras se usa la variante `--magenta` con texto `--ink`.
+- **Botón primario**: píldora `--blue` con texto blanco, 48px de alto mínimo y una flecha `→`. Hover: fondo `--magenta` con texto `--ink`, y la flecha se desplaza 4px. Foco: anillo de 3px `--blue` con 3px de separación. En las secciones oscuras se usa la variante `--magenta` con texto `--ink`.
 - **Botón secundario**: píldora con borde de 1.5px `--ink` y fondo transparente. Hover: se rellena de `--ink` y el texto pasa a `--paper`.
 - **Botón discreto**: texto subrayado con un desplazamiento de 0.2em. Hover: el subrayado se engrosa.
 - **Desactivado**: opacidad 0.45 y `cursor: not-allowed`.
