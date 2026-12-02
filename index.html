@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CIC Cicles Formatius · Disseny, decoració i informàtica a Gràcia, Barcelona</title>
+  <meta name="description" content="Escola de cicles formatius de grau mitjà i superior al barri de Gràcia, Barcelona: gràfica publicitària, decoració, producte gràfic interactiu, sistemes informàtics i xarxes. Entrevistes personalitzades tot el curs.">
+  <meta name="theme-color" content="#0E0E0C">
+  <link rel="icon" href="assets/img/logo-cicles.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Instrument+Serif:ital@1&display=swap">
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script src="assets/js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#contingut">Vés al contingut</a>
+
+  <!-- ============ CAPÇALERA ============ -->
+  <header class="site-header" id="top">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" aria-label="CIC Cicles Formatius, inici">
+        <img src="assets/img/logo-cicles.svg" alt="" width="120" height="40">
+      </a>
+      <nav class="nav" aria-label="Principal">
+        <ul id="menu" class="nav-list">
+          <li><a href="#cicles">Cicles</a></li>
+          <li><a href="#per-que">Per què el CIC</a></li>
+          <li><a href="#alumnat">Alumnat</a></li>
+          <li><a href="#cicfest">CIC Fest</a></li>
+          <li><a href="#contacte">Contacte</a></li>
+          <li class="nav-mobile-only"><a class="btn btn-magenta js-matricula" href="#matricula">Matricula't <span class="arrow" aria-hidden="true">→</span></a></li>
+        </ul>
+      </nav>
+      <a class="btn btn-primary header-cta js-matricula" href="#matricula">Matricula't <span class="arrow" aria-hidden="true">→</span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu">
+        <span class="menu-toggle-label">Menú</span>
+        <span class="menu-toggle-bars" aria-hidden="true"></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="contingut">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap">
+        <p class="eyebrow hero-eyebrow">
+          <span>CIC Cicles Formatius</span>
+          <span>Gràcia, Barcelona</span>
+          <span>Grau mitjà i superior</span>
+        </p>
+        <h1 id="hero-title" class="hero-title">
+          <span class="line">Formar-te</span>
+          <span class="line">en allò que</span>
+          <span class="line">t’<em>agrada.</em></span>
+        </h1>
+
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <p class="lead">Cicles formatius de disseny gràfic, decoració i informàtica, amb professorat en actiu, grups reduïts i pràctiques reals des del primer dia.</p>
+            <div class="actions">
+              <a class="btn btn-primary btn-lg js-matricula" href="#matricula">Matricula't <span class="arrow" aria-hidden="true">→</span></a>
+              <a class="btn btn-secondary btn-lg" href="#cicles">Veure cicles</a>
+            </div>
+          </div>
+          <figure class="hero-media">
+            <img src="assets/img/hero-aula.jpg" alt="Alumnes treballant amb un portàtil en un projecte d’animació gràfica a l’aula" width="1920" height="1280" fetchpriority="high">
+            <div class="badge" aria-hidden="true">
+              <svg viewBox="0 0 200 200">
+                <defs><path id="circ" d="M100,100 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0"/></defs>
+                <text><textPath href="#circ">Entrevistes personalitzades · tot el curs · </textPath></text>
+              </svg>
+              <span class="badge-arrow">↘</span>
+            </div>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ MARQUEE ============ -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>Gràfica Publicitària i Interactiva</span><i></i>
+        <span>Projectes i Direcció d’Obres de Decoració</span><i></i>
+        <span>Administració de Sistemes Informàtics en Xarxa</span><i></i>
+        <span>Assistència al Producte Gràfic Interactiu</span><i></i>
+        <span>Sistemes Microinformàtics i Xarxes</span><i></i>
+        <span>Gràfica Publicitària i Interactiva</span><i></i>
+        <span>Projectes i Direcció d’Obres de Decoració</span><i></i>
+        <span>Administració de Sistemes Informàtics en Xarxa</span><i></i>
+        <span>Assistència al Producte Gràfic Interactiu</span><i></i>
+        <span>Sistemes Microinformàtics i Xarxes</span><i></i>
+      </div>
+    </div>
+
+    <!-- ============ CICLES ============ -->
+    <section class="section cicles" id="cicles" aria-labelledby="cicles-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="cicles-title" class="display">Cicles <sup class="count">(05)</sup></h2>
+          <p class="section-intro">Estudis eminentment pràctics per entrar ràpidament al món laboral o continuar a la universitat. Tots els cicles són de matins, de 8 a 14.30 h.</p>
+        </div>
+
+        <h3 class="group-title"><span>Grau superior</span><span class="group-meta">2.000 h · dos cursos</span></h3>
+        <ul class="index" role="list">
+          <li class="index-item" data-img="assets/img/cicle-grafica.jpg">
+            <details>
+              <summary>
+                <span class="idx-num">01</span>
+                <span class="idx-name">Gràfica Publicitària i Interactiva</span>
+                <span class="idx-tag">Arts plàstiques i disseny</span>
+                <span class="idx-plus" aria-hidden="true"></span>
+              </summary>
+              <div class="idx-body">
+                <img src="assets/img/cicle-grafica.jpg" alt="Alumnes retocant una imatge amb Photoshop a l’aula" width="560" height="440" loading="lazy">
+                <div>
+                  <p>Forma professionals de la comunicació gràfica per a la publicitat, l’edició, el disseny, l’entorn multimèdia i els mitjans de comunicació.</p>
+                  <dl class="facts">
+                    <div><dt>Titulació</dt><dd>Tècnic/a superior d’arts plàstiques i disseny en Gràfica Publicitària</dd></div>
+                    <div><dt>Durada</dt><dd>Dos cursos acadèmics</dd></div>
+                    <div><dt>Horari</dt><dd>Matins, de 8 a 14.30 h</dd></div>
+                    <div><dt>Accés</dt><dd>Batxillerat artístic · Batxillerat i prova específica · Títol de tècnic/a d’arts plàstiques i disseny · Prova d’accés a grau superior</dd></div>
+                  </dl>
+                  <ul class="chips" role="list">
+                    <li>Convalidació de 42 ECTS del Grau en Disseny d’ELISAVA</li>
+                    <li>Dos títols oficials en tres anys (+ Gràfica Interactiva)</li>
+                    <li>Premis Laus i Blanc Festival</li>
+                    <li>Certificacions Adobe</li>
+                  </ul>
+                </div>
+              </div>
+            </details>
+          </li>
+          <li class="index-item" data-img="assets/img/centre.jpg">
+            <details>
+              <summary>
+                <span class="idx-num">02</span>
+                <span class="idx-name">Projectes i Direcció d’Obres de Decoració</span>
+                <span class="idx-tag">Arts plàstiques i disseny</span>
+                <span class="idx-plus" aria-hidden="true"></span>
+              </summary>
+              <div class="idx-body">
+                <img src="assets/img/centre.jpg" alt="Sala polivalent del centre amb taules i cadires blaves" width="560" height="440" loading="lazy">
+                <div>
+                  <p>Dissenyar, planificar i gestionar projectes d’espais interiors —habitatges, comerços, oficines o espais efímers— coordinant obres, equips, pressupostos i terminis.</p>
+                  <dl class="facts">
+                    <div><dt>Titulació</dt><dd>Tècnic/a superior en Projectes i Direcció d’Obres de Decoració</dd></div>
+                    <div><dt>Durada</dt><dd>2.000 h · dos cursos acadèmics</dd></div>
+                    <div><dt>Horari</dt><dd>Matins, de 8 a 14.30 h</dd></div>
+                    <div><dt>Accés</dt><dd>Batxillerat · Títol de tècnic de grau mitjà · Prova d’accés a grau superior</dd></div>
+                  </dl>
+                  <ul class="chips" role="list">
+                    <li>Workshops de direcció d’obra, materials i acabats</li>
+                    <li>Projecte integrat davant de professionals</li>
+                    <li>Masterclasses anuals</li>
+                  </ul>
+                </div>
+              </div>
+            </details>
+          </li>
+          <li class="index-item" data-img="assets/img/cicle-asix.jpg">
+            <details>
+              <summary>
+                <span class="idx-num">03</span>
+                <span class="idx-name">Administració de Sistemes Informàtics en Xarxa</span>
+                <span class="idx-tag">ASIX · Ciberseguretat</span>
+                <span class="idx-plus" aria-hidden="true"></span>
+              </summary>
+              <div class="idx-body">
+                <img src="assets/img/cicle-asix.jpg" alt="Alumnat del cicle d’Administració de Sistemes Informàtics" width="1100" height="619" loading="lazy">
+                <div>
+                  <p>Configurar, administrar i mantenir sistemes informàtics, garantint-ne la funcionalitat, la integritat dels recursos i els serveis.</p>
+                  <dl class="facts">
+                    <div><dt>Titulació</dt><dd>Tècnic/a superior en Administració de Sistemes Informàtics en Xarxa, perfil professional de ciberseguretat</dd></div>
+                    <div><dt>Durada</dt><dd>2.000 h · dos cursos acadèmics</dd></div>
+                    <div><dt>Horari</dt><dd>Matins, de 8 a 14.30 h</dd></div>
+                    <div><dt>Accés</dt><dd>Batxillerat · Títol de tècnic de grau mitjà · Prova d’accés a grau superior</dd></div>
+                  </dl>
+                  <ul class="chips" role="list">
+                    <li>Cisco NetAcad</li>
+                    <li>Insígnies IT Specialist</li>
+                    <li>Hackathon</li>
+                    <li>Beques Erasmus+</li>
+                  </ul>
+                </div>
+              </div>
+            </details>
+          </li>
+        </ul>
+
+        <h3 class="group-title"><span>Grau mitjà</span><span class="group-meta">dos cursos</span></h3>
+        <ul class="index" role="list">
+          <li class="index-item" data-img="assets/img/hero-aula.jpg">
+            <details>
+              <summary>
+                <span class="idx-num">04</span>
+                <span class="idx-name">Assistència al Producte Gràfic Interactiu</span>
+                <span class="idx-tag">APGI · Arts plàstiques i disseny</span>
+                <span class="idx-plus" aria-hidden="true"></span>
+              </summary>
+              <div class="idx-body">
+                <img src="assets/img/hero-aula.jpg" alt="Alumne animant un cartell amb After Effects" width="1920" height="1280" loading="lazy">
+                <div>
+                  <p>Edició web, producció i manteniment d’elements multimèdia i productes gràfics interactius.</p>
+                  <dl class="facts">
+                    <div><dt>Titulació</dt><dd>Tècnic en Assistència al Producte Gràfic Interactiu</dd></div>
+                    <div><dt>Durada</dt><dd>1.600 h · dos cursos acadèmics</dd></div>
+                    <div><dt>Horari</dt><dd>Matins, de 8 a 14.30 h</dd></div>
+                    <div><dt>Accés</dt><dd>ESO i prova específica d’arts plàstiques i disseny · Curs d’accés a grau mitjà i prova específica</dd></div>
+                  </dl>
+                  <ul class="chips" role="list">
+                    <li>Conveni amb ELISAVA</li>
+                    <li>Workshops i visites a estudis</li>
+                    <li>Membres de l’ADG-FAD</li>
+                  </ul>
+                </div>
+              </div>
+            </details>
+          </li>
+          <li class="index-item" data-img="assets/img/cicle-smx.png">
+            <details>
+              <summary>
+                <span class="idx-num">05</span>
+                <span class="idx-name">Sistemes Microinformàtics i Xarxes</span>
+                <span class="idx-tag">SMX · Informàtica</span>
+                <span class="idx-plus" aria-hidden="true"></span>
+              </summary>
+              <div class="idx-body">
+                <img src="assets/img/cicle-smx.png" alt="Alumna connectant cables de xarxa en un rack" width="420" height="274" loading="lazy">
+                <div>
+                  <p>Instal·lar, configurar i mantenir equips, xarxes i serveis digitals: muntar ordinadors, administrar sistemes operatius, configurar xarxes locals i donar suport tècnic.</p>
+                  <dl class="facts">
+                    <div><dt>Titulació</dt><dd>Tècnic en Sistemes Microinformàtics i Xarxes</dd></div>
+                    <div><dt>Durada</dt><dd>2.000 h · dos cursos acadèmics</dd></div>
+                    <div><dt>Horari</dt><dd>Matins, de 8 a 14.30 h</dd></div>
+                    <div><dt>Accés</dt><dd>Títol d’ESO · Curs d’accés a grau mitjà</dd></div>
+                  </dl>
+                  <ul class="chips" role="list">
+                    <li>Certificacions PUE Academy</li>
+                    <li>Beques Erasmus+</li>
+                  </ul>
+                </div>
+              </div>
+            </details>
+          </li>
+        </ul>
+      </div>
+      <div class="hover-preview" aria-hidden="true"><img alt=""></div>
+    </section>
+
+    <!-- ============ DADES ============ -->
+    <section class="dades" aria-labelledby="dades-title">
+      <div class="wrap">
+        <h2 id="dades-title" class="eyebrow">Les nostres dades</h2>
+        <ul class="stats" role="list">
+          <li><strong>70%</strong><span>Inserció laboral del nostre alumnat</span></li>
+          <li><strong>80%</strong><span>Continuïtat d’estudis: cursos específics, altres cicles o graus universitaris</span></li>
+          <li><strong>+20</strong><span>Anys d’experiència formant professionals a Gràcia</span></li>
+          <li><strong>Dual</strong><span>Formació Dual i borsa de treball pròpia</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ VALORS ============ -->
+    <section class="section valors" id="per-que" aria-labelledby="valors-title">
+      <div class="wrap valors-grid">
+        <div class="valors-head">
+          <h2 id="valors-title" class="display">Per què<br><em>el CIC</em></h2>
+          <p class="section-intro">Formem part de la Fundació CIC, que engloba sis escoles a tota Catalunya. Aquests són els set valors que ens diferencien.</p>
+          <figure class="valors-media">
+            <img src="assets/img/cicfest-sala.jpg" alt="Una ponent parla davant d’alumnes a la sala d’actes durant el CIC Fest" width="1600" height="1200" loading="lazy">
+          </figure>
+        </div>
+        <ol class="valors-list" role="list">
+          <li>
+            <span class="v-num">01</span>
+            <h3>Professorat en actiu</h3>
+            <p>Professionals que combinen la docència amb l’exercici real de la seva professió i porten a l’aula casos reals i metodologies del sector.</p>
+          </li>
+          <li>
+            <span class="v-num">02</span>
+            <h3>Equipaments</h3>
+            <p>Aules amb Mac i PC, taller de fotografia, serigrafia i maquetació, i sala d’impressió 3D. Un entorn pensat per experimentar i aprendre fent.</p>
+          </li>
+          <li>
+            <span class="v-num">03</span>
+            <h3>Món laboral</h3>
+            <p>Pràctiques en entorns reals supervisades per l’equip docent i per professionals de l’empresa, i una borsa de treball pròpia i activa.</p>
+          </li>
+          <li>
+            <span class="v-num">04</span>
+            <h3>Masterclasses</h3>
+            <p>Professionals en actiu i visites a tallers i agències. El curs culmina amb el CIC Fest, on es mostren els projectes de l’alumnat.</p>
+          </li>
+          <li>
+            <span class="v-num">05</span>
+            <h3>Personalització</h3>
+            <p>Grups reduïts, tutories individualitzades i el suport del Departament d’Orientació Psicopedagògica (DOP), que vetlla pel benestar de l’alumnat.</p>
+          </li>
+          <li>
+            <span class="v-num">06</span>
+            <h3>Acreditacions addicionals</h3>
+            <p>Certificacions oficials d’anglès amb CIC Idiomes i preparació per a les certificacions oficials d’Adobe i Cisco.</p>
+          </li>
+          <li>
+            <span class="v-num">07</span>
+            <h3>Erasmus+</h3>
+            <p>Beques per fer estades formatives i pràctiques a empreses d’altres països europeus.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ TREBALLS ============ -->
+    <section class="section treballs" id="alumnat" aria-labelledby="treballs-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="treballs-title" class="display">Fet a <em>l’aula</em></h2>
+          <p class="section-intro">Projectes integrats de l’alumnat de Gràfica Publicitària i Interactiva.</p>
+        </div>
+        <ul class="works" role="list">
+          <li class="work">
+            <img src="assets/img/projecte-fargas.gif" alt="Cartells i peces gràfiques del projecte (T)iempo" width="432" height="432" loading="lazy">
+            <h3>(T)iempo</h3>
+            <p class="work-author">Ariadna Fargas</p>
+            <p>Intervenció artística i social a Barcelona que proposa una pausa sobre el temps amb cartells, QR interactius, flyers i un diari recopilatori.</p>
+          </li>
+          <li class="work">
+            <img src="assets/img/projecte-lopez.gif" alt="Pàgines de la peça editorial El canvi i la transformació" width="432" height="432" loading="lazy">
+            <h3>El canvi i la transformació</h3>
+            <p class="work-author">Iciar López</p>
+            <p>Peça editorial sobre el canvi a partir de la dialèctica de tesi, antítesi i síntesi, on la maquetació evoluciona al ritme de les idees.</p>
+          </li>
+          <li class="work">
+            <img src="assets/img/projecte-rodriguez.gif" alt="Imatges del projecte 000 Lúmenes sobre la llum" width="480" height="480" loading="lazy">
+            <h3>000 Lúmenes</h3>
+            <p class="work-author">Oriol Rodríguez</p>
+            <p>Investigació visual i conceptual sobre la llum com a matèria, de l’arquitectura a la fotografia.</p>
+          </li>
+          <li class="work">
+            <img src="assets/img/projecte-riera.gif" alt="Pàgines del projecte editorial La siesta" width="432" height="432" loading="lazy">
+            <h3>La siesta</h3>
+            <p class="work-author">Zoe Riera</p>
+            <p>Projecte editorial que revalora la migdiada com a necessitat biològica, gest cultural i patrimoni immaterial.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ CIC FEST ============ -->
+    <section class="cicfest" id="cicfest" aria-labelledby="cicfest-title">
+      <div class="wrap cicfest-grid">
+        <div>
+          <p class="eyebrow">Festival de disseny i creativitat</p>
+          <h2 id="cicfest-title" class="cicfest-title">CIC<br>Fest</h2>
+        </div>
+        <div class="cicfest-copy">
+          <p class="cicfest-motto">Inspiració al <em>Day</em>,<br>networking al <em>Night</em>.</p>
+          <p>Xerrades i tallers amb estudis com 27 Lletres, Misterio Studio o Ana Dominguez Studio, i revisions de portafolis amb professionals de BOLD, Lo Siento o Elisava. Ja estem preparant la tercera edició.</p>
+          <a class="btn btn-ink btn-lg" href="https://cicfest.cat" target="_blank" rel="noopener">cicfest.cat <span class="arrow" aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TESTIMONIS ============ -->
+    <section class="section testimonis" aria-labelledby="testimonis-title">
+      <div class="wrap">
+        <h2 id="testimonis-title" class="eyebrow">Testimonis</h2>
+        <div class="quotes">
+          <figure class="quote quote-lg">
+            <blockquote>
+              <p>Venia d’un àmbit completament diferent, havia començat 1r de biologia i per mi el CIC ha significat <em>tot</em>. No sabia res en començar, vaig aprendre a dissenyar. Els professors van ser una peça clau en aquest procés.</p>
+            </blockquote>
+            <figcaption>
+              <img src="assets/img/t-lopez.jpg" alt="" width="277" height="340" loading="lazy">
+              <span><strong>Iciar López</strong> Alumni de Gràfica Publicitària</span>
+            </figcaption>
+          </figure>
+          <figure class="quote">
+            <blockquote>
+              <p>En el meu pas pel CIC he adquirit una metodologia de treball que s’ha nodrit per la constant companyia del professorat i dels meus companys. El seu tracte ha estat sempre amable i proper. Aproxima l’alumne a un món laboral realista on tots els projectes sempre reben un feedback constructiu que genera un ambient de treball ideal.</p>
+            </blockquote>
+            <figcaption>
+              <img src="assets/img/t-rodriguez.jpg" alt="" width="277" height="340" loading="lazy">
+              <span><strong>Oriol Rodríguez</strong> Gràfica Publicitària</span>
+            </figcaption>
+          </figure>
+          <figure class="quote">
+            <blockquote>
+              <p>El CIC és una de les escoles més competents i professionals; les seves especialitats i la seva passió et faran sortir al món laboral molt més segur i preparat.</p>
+            </blockquote>
+            <figcaption>
+              <img src="assets/img/t-fargas.jpg" alt="" width="277" height="340" loading="lazy">
+              <span><strong>Ariadna Fargas</strong> Gràfica Publicitària</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONVENIS ============ -->
+    <section class="convenis" aria-labelledby="convenis-title">
+      <div class="wrap convenis-grid">
+        <h2 id="convenis-title" class="eyebrow">Convenis i xarxa</h2>
+        <ul class="convenis-list" role="list">
+          <li>
+            <span class="conveni-word">ELISAVA</span>
+            <p>Oferim conjuntament els cicles d’Arts Plàstiques i Disseny amb ELISAVA, Escola Universitària de Disseny i Enginyeria de Barcelona.</p>
+          </li>
+          <li>
+            <span class="conveni-word">CIC Idiomes</span>
+            <p>Certificacions oficials d’anglès acreditades per CIC Idiomes, amb classes per nivells.</p>
+          </li>
+          <li>
+            <span class="conveni-word">Erasmus+</span>
+            <p>Pràctiques i estades formatives a Europa, amb la Carta Erasmus d’Educació Superior 2021-2027.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ MATRÍCULA ============ -->
+    <section class="section matricula" id="matricula" aria-labelledby="matricula-title">
+      <div class="wrap matricula-grid">
+        <h2 id="matricula-title" class="display">Comença<br>el teu <em>cicle</em>.</h2>
+        <div class="matricula-copy">
+          <p class="lead">Ens agradarà conèixer-te i explicar-te el nostre programa acadèmic. Fem entrevistes personalitzades durant tot el curs.</p>
+          <div class="actions">
+            <a class="btn btn-primary btn-lg js-matricula" href="#matricula">Matricula't <span class="arrow" aria-hidden="true">→</span></a>
+            <a class="btn btn-secondary btn-lg" href="mailto:cicles@fundaciocic.org?subject=Sol%C2%B7licitud%20d%27entrevista">Demana una entrevista</a>
+          </div>
+          <p class="matricula-contact">
+            <a href="tel:+34932001133">93 200 11 33</a>
+            <a href="mailto:cicles@fundaciocic.org">cicles@fundaciocic.org</a>
+          </p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ PEU ============ -->
+  <footer class="site-footer" id="contacte">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h2 class="footer-h">On som</h2>
+          <address>
+            Torrent de les Flors, 68-70<br>
+            08024 Barcelona (Gràcia)<br>
+            <a href="tel:+34932001133">93 200 11 33</a><br>
+            <a href="mailto:cicles@fundaciocic.org">cicles@fundaciocic.org</a>
+          </address>
+        </div>
+        <div class="footer-col">
+          <h2 class="footer-h">Com arribar</h2>
+          <ul role="list">
+            <li><b>Metro</b> L3 Fontana · L4 Joanic</li>
+            <li><b>FGC</b> Gràcia (L6, L7, S1, S2, S6, S7)</li>
+            <li><b>Bus</b> 116 · 39 · 114</li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h2 class="footer-h">Segueix-nos</h2>
+          <ul role="list">
+            <li><a href="https://www.instagram.com/cic_cicles/" target="_blank" rel="noopener">Instagram ↗</a></li>
+            <li><a href="https://www.facebook.com/ciclescic" target="_blank" rel="noopener">Facebook ↗</a></li>
+            <li><a href="https://x.com/CiclesCIC" target="_blank" rel="noopener">X ↗</a></li>
+            <li><a href="https://vimeo.com/ciclescic" target="_blank" rel="noopener">Vimeo ↗</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h2 class="footer-h">Alumnat</h2>
+          <ul role="list">
+            <li><a href="https://ciclesdisseny.moodleiccic.net/" target="_blank" rel="noopener">Moodle ↗</a></li>
+            <li><a href="https://elisavacicles.clickedu.eu/user.php?action=login" target="_blank" rel="noopener">Clickedu ↗</a></li>
+            <li><a href="https://www.office.com/" target="_blank" rel="noopener">Office 365 ↗</a></li>
+          </ul>
+        </div>
+        <div class="footer-col footer-col-wide">
+          <h2 class="footer-h">Fundació CIC</h2>
+          <ul class="inline-list" role="list">
+            <li><a href="https://www.iccic.edu/institucional" target="_blank" rel="noopener">Institució CIC</a></li>
+            <li><a href="https://thaubarcelona.org/" target="_blank" rel="noopener">Thau Barcelona</a></li>
+            <li><a href="https://thausantcugat.org/" target="_blank" rel="noopener">Thau Sant Cugat</a></li>
+            <li><a href="https://www.iccic.edu/escola-d-idiomes" target="_blank" rel="noopener">CIC Escola d’Idiomes</a></li>
+            <li><a href="https://cicbatxillerats.org/" target="_blank" rel="noopener">CIC Batxillerats</a></li>
+            <li><a href="https://www.iccic.edu/virtelia-escola-de-musica" target="_blank" rel="noopener">Virtèlia Escola de Música</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <p class="footer-mega" aria-hidden="true">CIC Cicles</p>
+
+      <div class="footer-bottom">
+        <p>© Institució Cultural del CIC – Fundació Privada</p>
+        <ul class="inline-list" role="list">
+          <li><a href="https://ciccicles.org/avis-legal/">Avís legal</a></li>
+          <li><a href="https://ciccicles.org/politica-de-privacitat/">Política de privacitat</a></li>
+          <li><a href="https://ciccicles.org/avis-de-cookies/">Cookies</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Barra fixa de matrícula (només mòbil) -->
+  <div class="sticky-cta">
+    <a class="btn btn-primary js-matricula" href="#matricula">Matricula't <span class="arrow" aria-hidden="true">→</span></a>
+    <a class="btn btn-secondary" href="tel:+34932001133">Truca’ns</a>
+  </div>
+</body>
+</html>

@@ -1,0 +1,39 @@
+/* Design tokens — see DESIGN.md. Pages use these names, never raw values. */
+:root {
+  /* Color */
+  --ink: #0E0E0C;
+  --paper: #F3F1EC;
+  --paper-2: #E7E4DC;
+  --muted: #57554F;
+  --blue: #0061A0;
+  --blue-strong: #004A7A;
+  --magenta: #FF2D95;
+  --error: #B42318;
+  --success: #1E7A46;
+  --warning: #9A5800;
+
+  /* Type */
+  --font-sans: "Bricolage Grotesque", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-serif: "Instrument Serif", Georgia, serif;
+  --fs-mega: clamp(56px, 13vw, 200px);
+  --fs-display: clamp(40px, 7vw, 104px);
+  --fs-h2: clamp(32px, 4.5vw, 56px);
+  --fs-h3: clamp(22px, 2.2vw, 28px);
+  --fs-lead: clamp(18px, 1.6vw, 22px);
+  --fs-body: 17px;
+  --fs-small: 14px;
+
+  /* Space (4-based) */
+  --s-1: 4px;  --s-2: 8px;  --s-3: 12px; --s-4: 16px; --s-5: 24px;
+  --s-6: 32px; --s-7: 48px; --s-8: 64px; --s-9: 96px; --s-10: 144px;
+  --gutter: clamp(16px, 4vw, 48px);
+  --max: 1440px;
+  --section: clamp(80px, 12vw, 176px);
+
+  /* Shape */
+  --radius-pill: 999px;
+  --line: 1px solid var(--ink);
+
+  /* Motion */
+  --ease: cubic-bezier(.2, .7, .2, 1);
+}
