@@ -22,7 +22,7 @@ em { font-family: var(--font-serif); font-style: italic; font-weight: 400; lette
 ::selection { background: var(--magenta); color: var(--ink); }
 
 :focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; }
-.on-dark :focus-visible, .site-footer :focus-visible, .cicfest :focus-visible { outline-color: currentColor; }
+.site-footer :focus-visible, .convenis :focus-visible, .cicfest :focus-visible { outline-color: currentColor; }
 
 .wrap { width: 100%; max-width: var(--max); margin-inline: auto; padding-inline: var(--gutter); }
 .section { padding-block: var(--section); }
@@ -86,7 +86,7 @@ em { font-family: var(--font-serif); font-style: italic; font-weight: 400; lette
 .brand img { width: 108px; height: auto; }
 .nav { margin-left: auto; }
 .nav-list { display: flex; gap: var(--s-6); list-style: none; margin: 0; padding: 0; }
-.nav-list a {
+.nav-list a:not(.btn) {
   text-decoration: none; font-weight: 500; font-size: 15px;
   background: linear-gradient(currentColor, currentColor) 0 100% / 0 1.5px no-repeat;
   transition: background-size .25s var(--ease); padding-block: 4px;
@@ -125,6 +125,7 @@ em { font-family: var(--font-serif); font-style: italic; font-weight: 400; lette
   .menu-open .nav-list { visibility: visible; opacity: 1; transition: opacity .25s var(--ease); }
   .nav-list a:not(.btn) { font-size: clamp(36px, 10vw, 64px); font-weight: 800; letter-spacing: -0.04em; line-height: 1.05; }
   .nav-mobile-only { display: block; margin-top: var(--s-5); }
+  .nav-list :focus-visible, .menu-open .menu-toggle:focus-visible { outline-color: var(--magenta); }
   .menu-open { overflow: hidden; }
 }
 
@@ -158,7 +159,7 @@ em { font-family: var(--font-serif); font-style: italic; font-weight: 400; lette
 .badge text { font-family: var(--font-sans); font-size: 15.5px; font-weight: 700; text-transform: uppercase; letter-spacing: .12em; fill: currentColor; }
 .badge-arrow { font-size: clamp(32px, 4vw, 48px); font-weight: 400; line-height: 1; }
 @keyframes spin { to { transform: rotate(360deg); } }
-@media (max-width: 899px) { .badge { left: auto; right: var(--s-4); bottom: auto; top: calc(var(--s-7) * -1); } }
+@media (max-width: 899px) { .badge { left: auto; right: var(--s-4); bottom: auto; top: calc(var(--s-6) * -1); } }
 
 /* ---------- Marquee ---------- */
 .marquee { border-block: var(--line); background: var(--ink); color: var(--paper); overflow: hidden; padding-block: var(--s-4); }
@@ -311,6 +312,7 @@ details[open] .idx-plus { transform: rotate(45deg); background: var(--magenta); 
 .footer-grid { display: grid; gap: var(--s-7) var(--s-6); grid-template-columns: repeat(2, 1fr); }
 @media (min-width: 900px) { .footer-grid { grid-template-columns: repeat(4, 1fr); } }
 .footer-col-wide { grid-column: 1 / -1; }
+@media (max-width: 599px) { .footer-grid > .footer-col:nth-child(-n+2) { grid-column: 1 / -1; } }
 .footer-h { font-size: var(--fs-small); text-transform: uppercase; letter-spacing: .08em; font-weight: 600; color: rgba(243,241,236,.6); margin-bottom: var(--s-4); }
 .site-footer address { font-style: normal; line-height: 1.7; }
 .site-footer ul li { line-height: 1.7; }
@@ -336,9 +338,10 @@ details[open] .idx-plus { transform: rotate(45deg); background: var(--magenta); 
     display: grid; grid-template-columns: 2fr 1fr; gap: var(--s-2);
     padding: var(--s-3) var(--gutter) calc(var(--s-3) + env(safe-area-inset-bottom));
     background: var(--paper); border-top: var(--line);
-    transform: translateY(110%); transition: transform .3s var(--ease);
+    transform: translateY(110%); visibility: hidden;
+    transition: transform .3s var(--ease), visibility 0s .3s;
   }
-  .sticky-cta.is-visible { transform: none; }
+  .sticky-cta.is-visible { transform: none; visibility: visible; transition: transform .3s var(--ease); }
   .site-footer { padding-bottom: 88px; }
 }
 
